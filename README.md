@@ -22,7 +22,16 @@ The APKs in Releases are the port's final builds: download one and play, with no
 
 Both APKs require Android 5.0 or later (`minSdk 21`). Choose by the ABIs the device supports and its Android version: the release build is for devices that support `arm64-v8a`; the compat build also includes `armeabi-v7a` for devices that do not. Only the combinations in the table were tested; other devices, GPUs and Android versions are untested. The compat build installs as a separate app (`org.fl.spike.compat`).
 
-**Contents:** [Downloads](#downloads) · [Development](#development) · [Repository layout](#repository-layout) · [Not in this repository](#not-in-this-repository) · [Building](#building) · [Issues](#issues) · [Credits](#credits) · [Legal](#legal)
+### Table of contents
+
+- [Downloads](#downloads)
+- [Development](#development)
+- [Repository layout](#repository-layout)
+- [Not in this repository](#not-in-this-repository)
+- [Building](#building)
+- [Issues](#issues)
+- [Credits](#credits)
+- [Legal](#legal)
 
 ### Development
 **Features and technical notes.** Several systems did not run directly on Android and had to be rebuilt: boss logic (phases, projectiles, AI states); the Witch's shop; the HUD's unfolding item menu, used for the items bought there; the light and darkness system (shadows and spotlights, most present in level 2); and the lightning flashes of level 1's storms. The old texture layout (`.pvr.ccz` tied to `.plist` atlases) was converted to `.png` + `.plist`, with the file-lookup logic adapted for it (`tools/assets_pipeline`, `FlPak`), and `.caf` audio was converted to `.ogg`.
@@ -93,7 +102,16 @@ Los APK de Releases son las builds finales del port: descarga uno y juega, sin n
 
 Ambos APK requieren Android 5.0 o superior (`minSdk 21`). Elige según las ABI que soporte el dispositivo y su versión de Android: la build release es para dispositivos con `arm64-v8a`; la build compat incluye además `armeabi-v7a` para los que no lo soportan. Solo se probaron las combinaciones de la tabla; el resto de dispositivos, GPU y versiones de Android no se han probado. La build compat se instala como una app aparte (`org.fl.spike.compat`).
 
-**Contenido:** [Descargas](#descargas) · [Desarrollo](#desarrollo) · [Estructura del repositorio](#estructura-del-repositorio) · [No incluido en este repositorio](#no-incluido-en-este-repositorio) · [Compilación](#compilación) · [Issues](#issues-1) · [Créditos](#créditos) · [Legal](#legal-1)
+### Tabla de contenidos
+
+- [Descargas](#descargas)
+- [Desarrollo](#desarrollo)
+- [Estructura del repositorio](#estructura-del-repositorio)
+- [No incluido en este repositorio](#no-incluido-en-este-repositorio)
+- [Compilación](#compilación)
+- [Issues](#issues-1)
+- [Créditos](#créditos)
+- [Legal](#legal-1)
 
 ### Desarrollo
 **Funcionalidades y notas técnicas.** Varios sistemas no corrían directamente en Android y hubo que reconstruirlos: la lógica de los jefes (fases, proyectiles, estados de IA); la tienda de la bruja; el menú desplegable de objetos del HUD, que se usa con los objetos comprados allí; el sistema de luz y oscuridad (sombras y focos, más presente en el nivel 2); y los destellos de los rayos en las tormentas del nivel 1. El sistema antiguo de texturas (`.pvr.ccz` conectado a sus `.plist`) se convirtió a `.png` + `.plist`, adaptando la lógica de búsqueda de archivos (`tools/assets_pipeline`, `FlPak`), y el audio `.caf` se convirtió a `.ogg`.
