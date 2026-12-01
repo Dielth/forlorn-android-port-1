@@ -1,0 +1,27 @@
+# Never commit: original game material
+*.ipa
+*.apk
+*.aab
+personal/
+original/
+work/
+logs/
+ghidra/
+*.asm
+decomp_*.c
+textures_png/
+android_assets/
+*.pak
+
+# Engine (clone it separately, see README)
+game/third_party/
+
+# Build / local
+build/
+.gradle/
+.cxx/
+local.properties
+*.jks
+*.keystore
+.idea/
+__pycache__/
